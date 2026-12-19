@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mr-kateba/Blazma-Tweak/releases/latest"><img src="https://img.shields.io/github/v/release/mr-kateba/Blazma-Tweak?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=F5C518" alt="الإصدار"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/mr-kateba/Blazma-Tweak?label=%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5" alt="الترخيص"></a>
+  <a href="https://github.com/mr-kateba/nakhla-tweak/releases/latest"><img src="https://img.shields.io/github/v/release/mr-kateba/nakhla-tweak?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=F5C518" alt="الإصدار"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mr-kateba/nakhla-tweak?label=%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5" alt="الترخيص"></a>
 </p>
 
 ---
@@ -27,7 +27,7 @@
 irm mr-kateba.github.io/tweak | iex
 ```
 
-أو نزّل الملف من [آخر إصدار](https://github.com/mr-kateba/Blazma-Tweak/releases/latest)، أو ثبّته من [مشغّل Nakhla](https://github.com/mr-kateba/blazma-launcher-releases/releases/latest).
+أو نزّل الملف من [آخر إصدار](https://github.com/mr-kateba/nakhla-tweak/releases/latest)، أو ثبّته من [مشغّل Nakhla](https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest).
 
 ## وش فيه؟
 
@@ -95,7 +95,7 @@ MIT. قائمة التطبيقات مستوحاة من [Win11Debloat](https://gi
 
 **Nakhla Tweak** (formerly Blazma Tweak) is a free, open-source Windows tuning tool with an Arabic and English interface: 100 reversible tweaks, a PC scan that recommends what fits your hardware, app removal, a startup manager, a live RAM page, power plans, cleanup, DNS and network tools, restore points and full undo. Nothing is sent anywhere.
 
-Run `irm mr-kateba.github.io/tweak | iex` in an administrator PowerShell, or download `NakhlaTweak.ps1` from the [latest release](https://github.com/mr-kateba/Blazma-Tweak/releases/latest) (`BlazmaTweak.ps1` there is the same file, kept for old links).
+Run `irm mr-kateba.github.io/tweak | iex` in an administrator PowerShell, or download `NakhlaTweak.ps1` from the [latest release](https://github.com/mr-kateba/nakhla-tweak/releases/latest) (`BlazmaTweak.ps1` there is the same file, kept for old links).
 
 <p align="center"><img src="docs/screenshots/home_en.png" width="760" alt="Home"></p>
 

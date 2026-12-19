@@ -1,4 +1,4 @@
-# Nakhla Tweak (formerly Blazma Tweak) - Arabic Windows tweaking tool by kateba (https://github.com/mr-kateba/Blazma-Tweak). MIT licence.
+# Nakhla Tweak (formerly Blazma Tweak) - Arabic Windows tweaking tool by kateba (https://github.com/mr-kateba/nakhla-tweak). MIT licence.
 param(
     [switch]$NoElevate,
     [switch]$DryRun,
@@ -13,7 +13,7 @@ param(
 )
 
 $BTVersion = '0.3.2'
-$BTReleaseUrl = 'https://github.com/mr-kateba/Blazma-Tweak/releases/latest/download/NakhlaTweak.ps1'
+$BTReleaseUrl = 'https://github.com/mr-kateba/nakhla-tweak/releases/latest/download/NakhlaTweak.ps1'
 
 # ---- Nakhla start-up window: a small branded window while the tool loads, so no console shows.
 # Shared by Nakhla Boost and Nakhla Tweak; keep both copies identical.
